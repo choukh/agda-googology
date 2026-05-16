@@ -58,11 +58,11 @@ Phase 6.2 HigherOrdᴰ: OrdH α 单一数据类型, α : Ordᴰ 参数化
 ## 3. 未来路线图
 
 
-**Phase 7 (SMB)** 已实测 ([SMB/FINDINGS.md](SMB/FINDINGS.md)): 把 [Eremondi 2023 SMB-trees](https://arxiv.org/abs/2312.06962) 移植入本仓库, 检验能否绕过 BoundedTrich 障碍. **结论: 不解**.
+**Phase 7 (SMB)** 已实测 ([SMB/FINDINGS.md](PastBTBO/SMB/FINDINGS.md)): 把 [Eremondi 2023 SMB-trees](https://arxiv.org/abs/2312.06962) 移植入本仓库, 检验能否绕过 BoundedTrich 障碍. **结论: 不解**.
 
-- ✅ Phase A: Tree + indMax + bound on Tree 落地 ([SMB/Core.lagda.md](SMB/Core.lagda.md), 140 LOC)
-- ❌ Phase B-1: Naive 桥接 Ordᴰ ↔ Tree 需 +-lmono 退化 ([SMB/Naive.lagda.md](SMB/Naive.lagda.md))
-- ❌ Phase B-2: Mahlo `smaxᴹ` 不能递归通过 `b : Sub a → Ordᴹ` ([SMB/Mahlo.lagda.md](SMB/Mahlo.lagda.md))
+- ✅ Phase A: Tree + indMax + bound on Tree 落地 ([SMB/Core.lagda.md](PastBTBO/SMB/Core.lagda.md), 140 LOC)
+- ❌ Phase B-1: Naive 桥接 Ordᴰ ↔ Tree 需 +-lmono 退化 ([SMB/Naive.lagda.md](PastBTBO/SMB/Naive.lagda.md))
+- ❌ Phase B-2: Mahlo `smaxᴹ` 不能递归通过 `b : Sub a → Ordᴹ` ([SMB/Mahlo.lagda.md](PastBTBO/SMB/Mahlo.lagda.md))
 
 **核心诊断**: SMB-trees 解 **算律** (`indMax` 的代数), 不解 **决策** (BoundedTrich). 决策性是 Brouwer-tree-paradigm 的内在限制 (constructive taboo 于 de Jong et al. 2026).
 
@@ -209,11 +209,12 @@ PastBTBO/Mahlo 770 LOC 不是浪费, 它**提前在 ψ(Ω_(Ω+α)) 级别遭遇�
 
 - [BTBO.lagda.md](BTBO.lagda.md) — 基线 ψ(Ω_Ω)
 - [Higher.agda](Higher.agda) — ψ((Ω_Ω)+(Ω_(ψ(Ω_Ω)+1)))
-- [HigherIter.lagda.md](HigherIter.lagda.md) — Phase 6.1 机械迭代
-- [HigherOrdᴰ.lagda.md](HigherOrdᴰ.lagda.md) — Phase 6.2 单一 OrdH α
-- [FINDINGS_Phase6.md](FINDINGS_Phase6.md) — Phase 6 实测报告
-- [PastBTBO/Mahlo/FINDINGS.md](PastBTBO/Mahlo/FINDINGS.md) + FINDINGS_Phase{2,3,4,5}.md — Mahlo 探索全部诊断 (撞墙记录)
+- [HigherGen/HigherIter.lagda.md](HigherGen/HigherIter.lagda.md) — Phase 6.1 机械迭代 (内嵌实测)
+- [HigherGen/HigherOrdᴰ.lagda.md](HigherGen/HigherOrdᴰ.lagda.md) — Phase 6.2 单一 OrdH α (内嵌实测)
+- [HigherGen/FINDINGS.md](HigherGen/FINDINGS.md) — Phase 6 umbrella overview
+- [PastBTBO/Mahlo/FINDINGS.md](PastBTBO/Mahlo/FINDINGS.md) — Mahlo 探索 umbrella (Phase 2-5 细节内嵌各 .lagda.md)
 - [PastBTBO/Naive/FINDINGS.md](PastBTBO/Naive/FINDINGS.md) — `+-lmono` 不真 (最早的 BoundedTrich 屏障实证)
+- [PastBTBO/SMB/FINDINGS.md](PastBTBO/SMB/FINDINGS.md) — Phase 7 SMB-trees 失败诊断 umbrella
 
 ## 8. 一句话总结
 
