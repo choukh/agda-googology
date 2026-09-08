@@ -4,5 +4,9 @@
 
 目标是利用类型宇宙的闭包与反射，通往单个 Mahlo 宇宙的证明论序数及其基本列，最终定义 `F_{α_M}`。
 
-从 [ROADMAP.md](ROADMAP.md) 开始。主线是宇宙规则实现、Mahlo 良序证明、端点统一化、基本列和 FGH。
+从 [ROADMAP.md](ROADMAP.md) 开始；首轮结果见 [FINDINGS.md](FINDINGS.md)。主线是宇宙规则实现、Mahlo 良序证明、端点统一化、基本列和 FGH。
 
+
+首轮代码：[Universe/External.agda](Universe/External.agda)。它已构造任意族算子的安全子宇宙及解码相容等式，并实现原文 §5.9 的族重编码。完整 MLM 解释、Mahlo 良序证明与端点仍未完成。
+
+研究审计：[理论与宿主](THEORY.md) · [规则表](RULE-MATRIX.md) · [反射依赖](REFLECTION-PLAN.md) · [端点](ENDPOINT.md) · [基本列方案](FUNDAMENTAL-PLAN.md)。
