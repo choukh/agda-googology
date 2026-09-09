@@ -9,5 +9,4 @@
 - [OCF/BTBO.lagda.md](OCF/BTBO.lagda.md)：保留在成品区的 OCF 文章。
 
 
-[Mahlo](Mahlo/README.md) 是进行中的类型宇宙飞跃研究，尚不属于成品，也不参与默认文档发布。
 

@@ -3,7 +3,6 @@
 ## 阅读入口
 
 - [成品源码](src/README.md)：`Veblen/`、`WellFormed/`、`Bridged/`、`Lower.lagda.md` 与 `OCF/BTBO.lagda.md`。
-- [Mahlo 研究](src/Mahlo/README.md)：通过类型宇宙的闭包与反射探索 `F_{α_M}`，尚非成品。
 
 
 ## Requirements
