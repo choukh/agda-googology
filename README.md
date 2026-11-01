@@ -2,7 +2,7 @@
 
 ## 阅读入口
 
-- [成品源码](src/README.md)：`Veblen/`、`WellFormed/`、`Bridged/`、`Lower.lagda.md` 与 `OCF/BTBO.lagda.md`。
+- [成品源码](src/README.md): `Veblen/`, `WellFormed/`, `Bridged/`, `Lower.lagda.md` 与 `OCF/BTBO.lagda.md`. 只收作者亲手写的成品文章.
 
 
 ## Requirements
