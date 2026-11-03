@@ -4,6 +4,8 @@
 
 - [成品源码](src/README.md): `Veblen/`, `WellFormed/`, `Bridged/`, `Lower.lagda.md` 与 `OCF/BTBO.lagda.md`. 只收作者亲手写的成品文章.
 
+总纲领与协作约定见 [AGENTS.md](AGENTS.md)。
+
 
 ## Requirements
 
